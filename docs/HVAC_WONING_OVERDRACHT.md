@@ -27,6 +27,7 @@ Dit document start een nieuw gesprek met Claude over de ventilatiecontroller voo
 1. v1.5 via de kabel uploaden, daarna een OTA-test; spanning bij 100 % meten en als Vmax invullen.
 2. Testen op de unit van Maarten; definitieve plaats met goed WiFi-bereik.
 3. Optioneel, als Maarten wil: koppeling met Google Home via de Matterbridge op de RPi (zie de uitleg voor Maarten).
+4. Bij een koppeling met Google Home of Apple Home (punt 3): elk element (ventilatie, sensoren) als **apart toestel met eigen naam**, niet als onderdeel van één samengesteld toestel (afspraak FiDel 9/12; Apple toont de namen van onderdelen niet).
 
 ## 4. Praktisch
 
